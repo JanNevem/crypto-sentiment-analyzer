@@ -691,5 +691,14 @@
     "score": -10,
     "size": "30-40%",
     "previous_sentiment": "ULTRA BEARISH"
+  },
+  {
+    "timestamp": "2026-12-06T23:18:04.471016",
+    "type": "Scout Exit",
+    "direction": "SELL",
+    "sentiment": "BEARISH",
+    "score": -8,
+    "size": "5-10%",
+    "previous_sentiment": "BEARISH"
   }
 ]
