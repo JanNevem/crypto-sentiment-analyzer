@@ -682,5 +682,14 @@
     "score": -10,
     "size": "30-40%",
     "previous_sentiment": "ULTRA BEARISH"
+  },
+  {
+    "timestamp": "2026-12-06T08:09:45.409425",
+    "type": "Core Exit",
+    "direction": "SELL",
+    "sentiment": "BEARISH",
+    "score": -10,
+    "size": "30-40%",
+    "previous_sentiment": "ULTRA BEARISH"
   }
 ]
