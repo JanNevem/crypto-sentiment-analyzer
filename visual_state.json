@@ -1,6 +1,6 @@
 {
   "slot_utc": "2026-12-19T20:00:00+00:00",
-  "timestamp": "2026-12-19T20:42:04.932599",
+  "timestamp": "2026-12-19T23:31:25.844668",
   "asset": "BTC",
   "score": -1,
   "max_score": 20,
@@ -30668,7 +30668,7 @@
     },
     {
       "slot_utc": "2026-12-19T20:00:00+00:00",
-      "timestamp": "2026-12-19T20:42:04.932599",
+      "timestamp": "2026-12-19T23:31:25.844668",
       "asset": "BTC",
       "score": -1,
       "max_score": 20,
@@ -30701,31 +30701,31 @@
             "volume_trend": "Decreasing",
             "signal": -1,
             "description": "Volume is decreasing - Weak confirmation",
-            "current_volume": 7704282.98,
-            "average_volume": 39626842.12
+            "current_volume": 6964427.32,
+            "average_volume": 34486722.71
           },
           "profile": {
             "volume_trend": "OBV Increasing",
-            "current_volume": 751640787.2656058,
-            "avg_volume": 2121396642.0259128,
+            "current_volume": 800159095.927233,
+            "avg_volume": 2123822557.4589944,
             "volume_spike": false,
             "volume_increasing": false,
-            "on_balance_volume": -13254867893.736506,
+            "on_balance_volume": -13206349585.074879,
             "obv_trend": "Increasing",
             "signal": 1,
             "confidence": "Medium",
-            "timestamp": "2026-12-19T20:41:55.943142"
+            "timestamp": "2026-12-19T23:31:15.033431"
           }
         },
         "trend": {
           "strength": 3,
           "direction": "Down",
-          "description": "ADX 46.3; +DI 16.6; -DI 31.6; momentum 0.43 ATR",
+          "description": "ADX 46.3; +DI 16.6; -DI 31.6; momentum 0.46 ATR",
           "adx": 46.27,
           "plus_di": 16.62,
           "minus_di": 31.58,
           "atr": 2999.25,
-          "momentum_5d_atr": 0.43,
+          "momentum_5d_atr": 0.46,
           "time_series_momentum": {
             "score": -2,
             "state": "adverse",
@@ -30765,7 +30765,7 @@
         "open_interest": {
           "trend": "Stable",
           "price_direction": "Up",
-          "change_pct": -0.25,
+          "change_pct": -0.54,
           "score": 0
         },
         "funding": {
@@ -30863,31 +30863,31 @@
         "volume_trend": "Decreasing",
         "signal": -1,
         "description": "Volume is decreasing - Weak confirmation",
-        "current_volume": 7704282.98,
-        "average_volume": 39626842.12
+        "current_volume": 6964427.32,
+        "average_volume": 34486722.71
       },
       "profile": {
         "volume_trend": "OBV Increasing",
-        "current_volume": 751640787.2656058,
-        "avg_volume": 2121396642.0259128,
+        "current_volume": 800159095.927233,
+        "avg_volume": 2123822557.4589944,
         "volume_spike": false,
         "volume_increasing": false,
-        "on_balance_volume": -13254867893.736506,
+        "on_balance_volume": -13206349585.074879,
         "obv_trend": "Increasing",
         "signal": 1,
         "confidence": "Medium",
-        "timestamp": "2026-12-19T20:41:55.943142"
+        "timestamp": "2026-12-19T23:31:15.033431"
       }
     },
     "trend": {
       "strength": 3,
       "direction": "Down",
-      "description": "ADX 46.3; +DI 16.6; -DI 31.6; momentum 0.43 ATR",
+      "description": "ADX 46.3; +DI 16.6; -DI 31.6; momentum 0.46 ATR",
       "adx": 46.27,
       "plus_di": 16.62,
       "minus_di": 31.58,
       "atr": 2999.25,
-      "momentum_5d_atr": 0.43,
+      "momentum_5d_atr": 0.46,
       "time_series_momentum": {
         "score": -2,
         "state": "adverse",
@@ -30927,7 +30927,7 @@
     "open_interest": {
       "trend": "Stable",
       "price_direction": "Up",
-      "change_pct": -0.25,
+      "change_pct": -0.54,
       "score": 0
     },
     "funding": {
