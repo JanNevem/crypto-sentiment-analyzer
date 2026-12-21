@@ -1,181 +1,12 @@
 {
-  "slot_utc": "2026-12-21T04:00:00+00:00",
-  "timestamp": "2026-12-21T06:54:04.430954",
+  "slot_utc": "2026-12-21T16:00:00+00:00",
+  "timestamp": "2026-12-21T16:26:56.764307",
   "asset": "BTC",
   "score": -3,
   "max_score": 20,
   "sentiment": "CONSOLIDATION",
   "regime": "orange",
   "history": [
-    {
-      "slot_utc": "2026-10-27T16:00:00+00:00",
-      "timestamp": "2026-10-27T16:39:58.917742",
-      "asset": "BTC",
-      "score": -3,
-      "max_score": 20,
-      "sentiment": "CONSOLIDATION",
-      "regime": "orange",
-      "indicators": {
-        "early_reversal": {
-          "rsi_divergence": 0,
-          "macd_divergence": 0,
-          "whale_activity": 0,
-          "structure_break": 0,
-          "total": 0
-        },
-        "confirmatory": {
-          "fear_greed": 0,
-          "trend_strength": -2,
-          "volume": 0,
-          "bollinger_bands": 0,
-          "volume_profile": -1,
-          "open_interest": 0,
-          "funding_rate": 0,
-          "dollar_strength": 0,
-          "total": -3
-        }
-      },
-      "metrics": {
-        "volume": {
-          "confirmation": {
-            "confirming": true,
-            "volume_trend": "Stable",
-            "signal": 0,
-            "description": "Volume is stable - Confirming trend",
-            "current_volume": 44456700.82,
-            "average_volume": 41055695.53
-          },
-          "profile": {
-            "volume_trend": "OBV Decreasing",
-            "current_volume": 751023499.5339618,
-            "avg_volume": 1096966524.2929788,
-            "volume_spike": false,
-            "volume_increasing": false,
-            "on_balance_volume": -7401946717.773718,
-            "obv_trend": "Decreasing",
-            "signal": -1,
-            "confidence": "Medium",
-            "timestamp": "2026-10-27T16:39:58.044217"
-          }
-        },
-        "trend": {
-          "strength": 4,
-          "direction": "Down",
-          "description": "ADX 18.0; +DI 15.1; -DI 23.0; momentum -0.38 ATR",
-          "adx": 18.03,
-          "plus_di": 15.13,
-          "minus_di": 23.02,
-          "atr": 1964.36,
-          "momentum_5d_atr": -0.38,
-          "time_series_momentum": {
-            "score": -2,
-            "state": "adverse",
-            "quality": {
-              "status": "available",
-              "source": "Binance BTCUSDT spot OHLCV",
-              "bar_policy": "completed UTC candles only",
-              "parameter_version": "tsmom-v1"
-            },
-            "horizons": {
-              "daily": {
-                "state": "adverse",
-                "score": -1,
-                "return_pct": -6.311,
-                "bars": 59,
-                "required_bars": 21,
-                "interval": "1d",
-                "lookback_bars": 20
-              },
-              "four_hour": {
-                "state": "adverse",
-                "score": -1,
-                "return_pct": -3.465,
-                "bars": 149,
-                "required_bars": 121,
-                "interval": "4h",
-                "lookback_bars": 120
-              }
-            }
-          },
-          "quality": {
-            "status": "available",
-            "source": "Binance BTCUSDT daily OHLCV",
-            "freshness": "daily"
-          }
-        },
-        "open_interest": {
-          "trend": "Stable",
-          "price_direction": "Up",
-          "change_pct": -1.23,
-          "score": 0
-        },
-        "funding": {
-          "state": "Neutral",
-          "rate": 0.0001,
-          "score": 0
-        }
-      },
-      "data_quality": {
-        "rsi_divergence": {
-          "status": "available",
-          "source": "Binance BTCUSDT daily OHLCV"
-        },
-        "macd_momentum": {
-          "status": "available",
-          "source": "Binance BTCUSDT daily OHLCV"
-        },
-        "whale_activity": {
-          "status": "unavailable",
-          "source": "No configured on-chain provider"
-        },
-        "structure_break": {
-          "status": "available",
-          "source": "Binance BTCUSDT 4H OHLCV"
-        },
-        "fear_greed": {
-          "status": "available",
-          "source": "Alternative.me"
-        },
-        "trend_strength": {
-          "status": "available",
-          "source": "Binance BTCUSDT daily OHLCV",
-          "freshness": "daily"
-        },
-        "time_series_momentum": {
-          "status": "available",
-          "source": "Binance BTCUSDT spot OHLCV",
-          "bar_policy": "completed UTC candles only",
-          "parameter_version": "tsmom-v1"
-        },
-        "volume_confirmation": {
-          "status": "available",
-          "role": "context_only"
-        },
-        "bollinger_bands": {
-          "status": "available",
-          "source": "Binance BTCUSDT daily OHLCV"
-        },
-        "volume_profile": {
-          "status": "available",
-          "source": "Binance BTCUSDT daily OHLCV"
-        },
-        "open_interest": {
-          "status": "available",
-          "source": "Binance Futures + 4H price context"
-        },
-        "funding_rate": {
-          "status": "available",
-          "source": "Binance Futures"
-        },
-        "dollar_strength": {
-          "status": "available",
-          "source": "Federal Reserve FRED DTWEXBGS"
-        }
-      },
-      "signal": null,
-      "changed": false,
-      "previous_sentiment": "CONSOLIDATION"
-    },
     {
       "slot_utc": "2026-10-27T20:00:00+00:00",
       "timestamp": "2026-10-27T20:58:13.417590",
@@ -30834,15 +30665,184 @@
       "signal": null,
       "changed": false,
       "previous_sentiment": "CONSOLIDATION"
+    },
+    {
+      "slot_utc": "2026-12-21T16:00:00+00:00",
+      "timestamp": "2026-12-21T16:26:56.764307",
+      "asset": "BTC",
+      "score": -3,
+      "max_score": 20,
+      "sentiment": "CONSOLIDATION",
+      "regime": "orange",
+      "indicators": {
+        "early_reversal": {
+          "rsi_divergence": 0,
+          "macd_divergence": 0,
+          "whale_activity": 0,
+          "structure_break": 0,
+          "total": 0
+        },
+        "confirmatory": {
+          "fear_greed": -2,
+          "trend_strength": -2,
+          "volume": 0,
+          "bollinger_bands": 0,
+          "volume_profile": 1,
+          "open_interest": 0,
+          "funding_rate": 0,
+          "dollar_strength": 0,
+          "total": -3
+        }
+      },
+      "metrics": {
+        "volume": {
+          "confirmation": {
+            "confirming": false,
+            "volume_trend": "Decreasing",
+            "signal": -1,
+            "description": "Volume is decreasing - Weak confirmation",
+            "current_volume": 17122931.99,
+            "average_volume": 35279172.07
+          },
+          "profile": {
+            "volume_trend": "OBV Increasing",
+            "current_volume": 672619952.2203437,
+            "avg_volume": 2054590559.5530136,
+            "volume_spike": false,
+            "volume_increasing": false,
+            "on_balance_volume": -18609995909.35117,
+            "obv_trend": "Increasing",
+            "signal": 1,
+            "confidence": "Medium",
+            "timestamp": "2026-12-21T16:26:47.604424"
+          }
+        },
+        "trend": {
+          "strength": 3,
+          "direction": "Down",
+          "description": "ADX 44.5; +DI 15.2; -DI 31.6; momentum 0.38 ATR",
+          "adx": 44.45,
+          "plus_di": 15.21,
+          "minus_di": 31.59,
+          "atr": 2826.06,
+          "momentum_5d_atr": 0.38,
+          "time_series_momentum": {
+            "score": -2,
+            "state": "adverse",
+            "quality": {
+              "status": "available",
+              "source": "Binance BTCUSDT spot OHLCV",
+              "bar_policy": "completed UTC candles only",
+              "parameter_version": "tsmom-v1"
+            },
+            "horizons": {
+              "daily": {
+                "state": "adverse",
+                "score": -1,
+                "return_pct": -22.092,
+                "bars": 59,
+                "required_bars": 21,
+                "interval": "1d",
+                "lookback_bars": 20
+              },
+              "four_hour": {
+                "state": "adverse",
+                "score": -1,
+                "return_pct": -25.969,
+                "bars": 149,
+                "required_bars": 121,
+                "interval": "4h",
+                "lookback_bars": 120
+              }
+            }
+          },
+          "quality": {
+            "status": "available",
+            "source": "Binance BTCUSDT daily OHLCV",
+            "freshness": "daily"
+          }
+        },
+        "open_interest": {
+          "trend": "Stable",
+          "price_direction": "Down",
+          "change_pct": 2.79,
+          "score": 0
+        },
+        "funding": {
+          "state": "Neutral",
+          "rate": 4.443e-05,
+          "score": 0
+        }
+      },
+      "data_quality": {
+        "rsi_divergence": {
+          "status": "available",
+          "source": "Binance BTCUSDT daily OHLCV"
+        },
+        "macd_momentum": {
+          "status": "available",
+          "source": "Binance BTCUSDT daily OHLCV"
+        },
+        "whale_activity": {
+          "status": "unavailable",
+          "source": "No configured on-chain provider"
+        },
+        "structure_break": {
+          "status": "available",
+          "source": "Binance BTCUSDT 4H OHLCV"
+        },
+        "fear_greed": {
+          "status": "available",
+          "source": "Alternative.me"
+        },
+        "trend_strength": {
+          "status": "available",
+          "source": "Binance BTCUSDT daily OHLCV",
+          "freshness": "daily"
+        },
+        "time_series_momentum": {
+          "status": "available",
+          "source": "Binance BTCUSDT spot OHLCV",
+          "bar_policy": "completed UTC candles only",
+          "parameter_version": "tsmom-v1"
+        },
+        "volume_confirmation": {
+          "status": "available",
+          "role": "context_only"
+        },
+        "bollinger_bands": {
+          "status": "available",
+          "source": "Binance BTCUSDT daily OHLCV"
+        },
+        "volume_profile": {
+          "status": "available",
+          "source": "Binance BTCUSDT daily OHLCV"
+        },
+        "open_interest": {
+          "status": "available",
+          "source": "Binance Futures + 4H price context"
+        },
+        "funding_rate": {
+          "status": "available",
+          "source": "Binance Futures"
+        },
+        "dollar_strength": {
+          "status": "unavailable",
+          "source": "Federal Reserve FRED DTWEXBGS"
+        }
+      },
+      "signal": null,
+      "changed": false,
+      "previous_sentiment": "CONSOLIDATION"
     }
   ],
   "indicators": {
     "early_reversal": {
       "rsi_divergence": 0,
-      "macd_divergence": 2,
+      "macd_divergence": 0,
       "whale_activity": 0,
-      "structure_break": -1,
-      "total": 1
+      "structure_break": 0,
+      "total": 0
     },
     "confirmatory": {
       "fear_greed": -2,
@@ -30852,42 +30852,42 @@
       "volume_profile": 1,
       "open_interest": 0,
       "funding_rate": 0,
-      "dollar_strength": -1,
-      "total": -4
+      "dollar_strength": 0,
+      "total": -3
     }
   },
   "metrics": {
     "volume": {
       "confirmation": {
-        "confirming": true,
-        "volume_trend": "Stable",
-        "signal": 0,
-        "description": "Volume is stable - Confirming trend",
-        "current_volume": 29430556.01,
-        "average_volume": 32064488.39
+        "confirming": false,
+        "volume_trend": "Decreasing",
+        "signal": -1,
+        "description": "Volume is decreasing - Weak confirmation",
+        "current_volume": 17122931.99,
+        "average_volume": 35279172.07
       },
       "profile": {
         "volume_trend": "OBV Increasing",
-        "current_volume": 240986583.69328,
-        "avg_volume": 2033008891.1266606,
+        "current_volume": 672619952.2203437,
+        "avg_volume": 2054590559.5530136,
         "volume_spike": false,
         "volume_increasing": false,
-        "on_balance_volume": -18178362540.824104,
+        "on_balance_volume": -18609995909.35117,
         "obv_trend": "Increasing",
         "signal": 1,
         "confidence": "Medium",
-        "timestamp": "2026-12-21T06:53:54.186838"
+        "timestamp": "2026-12-21T16:26:47.604424"
       }
     },
     "trend": {
       "strength": 3,
       "direction": "Down",
-      "description": "ADX 44.3; +DI 15.5; -DI 30.3; momentum 0.66 ATR",
-      "adx": 44.27,
-      "plus_di": 15.49,
-      "minus_di": 30.33,
-      "atr": 2774.76,
-      "momentum_5d_atr": 0.66,
+      "description": "ADX 44.5; +DI 15.2; -DI 31.6; momentum 0.38 ATR",
+      "adx": 44.45,
+      "plus_di": 15.21,
+      "minus_di": 31.59,
+      "atr": 2826.06,
+      "momentum_5d_atr": 0.38,
       "time_series_momentum": {
         "score": -2,
         "state": "adverse",
@@ -30910,7 +30910,7 @@
           "four_hour": {
             "state": "adverse",
             "score": -1,
-            "return_pct": -24.744,
+            "return_pct": -25.969,
             "bars": 149,
             "required_bars": 121,
             "interval": "4h",
@@ -30926,13 +30926,13 @@
     },
     "open_interest": {
       "trend": "Stable",
-      "price_direction": "Up",
-      "change_pct": 1.09,
+      "price_direction": "Down",
+      "change_pct": 2.79,
       "score": 0
     },
     "funding": {
       "state": "Neutral",
-      "rate": 5.012e-05,
+      "rate": 4.443e-05,
       "score": 0
     }
   },
@@ -30992,7 +30992,7 @@
       "source": "Binance Futures"
     },
     "dollar_strength": {
-      "status": "available",
+      "status": "unavailable",
       "source": "Federal Reserve FRED DTWEXBGS"
     }
   }
